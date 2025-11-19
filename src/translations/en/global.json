@@ -28,23 +28,27 @@
   },
 
   "projects": {
-    "title": "Check out the featured projects",
+    "title": "Featured Projects",
+    "church": {
+      "summary": "Modern and responsive institutional website for Igreja da Graça in João Pessoa.",
+      "description": "Designed with simple navigation, clear information, and easy maintenance in mind. The project includes institutional pages, an events agenda, donations area, and social media integration — all built to offer a fast and accessible experience for church members."
+    },
     "planner": {
-      "summary": "Your travel planning, simplified and collaborative.",
-      "description": "Plann.er is a platform that makes trip scheduling more organized and fun. With it, you can plan all the details of your trip, add reminders, share with friends or family, and ensure everything goes according to plan."
+      "summary": "A fast, visual, and collaborative way to plan your trips.",
+      "description": "Plann.er is a platform where users can organize their entire trip in one place. You can build itineraries, add reminders, share plans with friends, and track everything in a simple, visual, and intuitive flow."
     },
     "taskManage": {
-      "summary": "Manage your services with ease and organization.",
-      "description": "This platform allows users to create an account to manage services and tasks. Ideal for businesses or freelancers, the tool facilitates the control of open services such as maintenance, projects, or any type of professional activity, all in one place."
+      "summary": "Organize services and tasks without the hassle.",
+      "description": "A tool built for businesses and freelancers who need to track ongoing services. Users can register tasks, update status, monitor progress, and keep everything centralized. The UI is designed for clarity and speed, without distractions."
     },
     "cashing": {
-      "summary": "Control your finances in a simple and efficient way.",
-      "description": "Cashing is an intuitive platform for managing your bank notes. Here, users can record earnings, monitor expenses, and maintain complete control of personal finances in a practical and organized manner."
+      "summary": "Simple and direct financial control.",
+      "description": "Cashing lets users record income, track expenses, and view their balance through a clean and friendly interface. The goal is to give a clear overview of personal finances without unnecessary complexity."
     },
     "portfolio": {
       "title": "Personal Portfolio",
-      "summary": "My personal portfolio, built with React, TypeScript, and Tailwind CSS, featuring responsive design and clean code.",
-      "description": "This is my personal portfolio, developed with React, TypeScript, and Tailwind CSS. The site focuses on responsive design and accessibility, following clean code practices to ensure clean and efficient code. The design is minimalistic and modern, providing a smooth and intuitive user experience."
+      "summary": "My personal portfolio built with React, TypeScript, and TailwindCSS, focused on performance and a clean layout.",
+      "description": "I built this site with a strong focus on responsiveness, accessibility, and clean code. The design is minimalistic and straightforward, prioritizing fast navigation and a smooth experience across all devices."
     }
   },
 

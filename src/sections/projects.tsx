@@ -8,6 +8,7 @@ import 'swiper/css';
 import 'swiper/css/effect-coverflow';
 import 'swiper/css/pagination';
 
+import churchMockup from "../assets/church-mockup.png"
 import cashingMockup from "../assets/cashing-mockup.png"
 import dashboardMockup from "../assets/dashboard-mockup.png"
 import plannerMockup from "../assets/planner-mockup.png"
@@ -45,6 +46,14 @@ export function Projects() {
           modules={[EffectCoverflow, Pagination]}
           className="flex justify-center items-center pb-20"
         >
+          <SwiperSlide>
+            <ProjectMockup 
+              mockupImage={churchMockup}
+              name="IIGD João Pessoa"
+              summary={t("projects.church.summary")}
+              description={t("projects.church.description")}
+            />
+          </SwiperSlide>
           <SwiperSlide>
             <ProjectMockup 
               mockupImage={plannerMockup}

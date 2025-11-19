@@ -28,23 +28,27 @@
   },
 
   "projects": {
-    "title": "Veja os projetos em destaque",
+    "title": "Projetos em destaque",
+    "church": {
+      "summary": "Site institucional moderno e responsivo para a Igreja da Graça de João Pessoa.",
+      "description": "Focado em navegação simples, clareza nas informações e fácil manutenção. O projeto inclui páginas institucionais, agenda de eventos, doaçoes e integração com redes sociais — tudo pensado para entregar uma experiência rápida e acessível aos membros da igreja."
+    },
     "planner": {
-      "summary": "Seu planejamento de viagens, descomplicado e colaborativo.",
-      "description": "Plann.er é uma plataforma que torna o agendamento de viagens mais organizado e divertido. Com ela, você pode planejar todos os detalhes da viagem, adicionar lembretes, compartilhar com amigos ou familiares e garantir que tudo saia conforme o planejado."
+      "summary": "Planejamento de viagens rápido, visual e feito pra colaborar.",
+      "description": "O Plann.er é uma plataforma onde o usuário organiza toda a viagem em um só lugar. Dá pra criar roteiros, adicionar lembretes, compartilhar com amigos e acompanhar tudo de forma simples e visual. Meu foco foi deixar o fluxo intuitivo e a experiência leve."
     },
     "taskManage": {
-      "summary": "Gerencie seus serviços com facilidade e organização.",
-      "description": "Essa plataforma permite que o usuário crie uma conta para gerenciar serviços e tarefas. Ideal para empresas ou freelancers, a ferramenta facilita o controle de serviços em aberto, como manutenção, projetos ou qualquer tipo de atividade profissional, tudo em um só lugar."
+      "summary": "Organize serviços e tarefas sem complicação.",
+      "description": "Ferramenta criada para empresas e freelancers acompanharem serviços em andamento. O usuário pode cadastrar tarefas, classificar por status, acompanhar progresso e manter tudo centralizado. A interface é pensada para velocidade e clareza, sem distrações."
     },
     "cashing": {
-      "summary": "Controle suas finanças de maneira simples e eficiente.",
-      "description": "Cashing é uma plataforma intuitiva para gerenciar suas anotações bancárias. Aqui, o usuário pode registrar ganhos, monitorar gastos e manter o controle completo das finanças pessoais de forma prática e organizada."
+      "summary": "Controle financeiro simples, direto e sem burocracia.",
+      "description": "O Cashing permite registrar ganhos, despesas e acompanhar o saldo com uma interface amigável. A ideia é dar ao usuário uma visão clara das finanças sem telas confusas ou excesso de passos. Tudo objetivo e fácil de usar."
     },
     "portfolio": {
       "title": "Portfólio pessoal",
-      "summary": "Meu portfólio pessoal, criado com React, TypeScript e Tailwind CSS, com design responsivo e clean code.",
-      "description": "O site foca em design responsivo e acessibilidade, seguindo práticas de clean code para garantir um código limpo e eficiente. O design é minimalista e moderno, proporcionando uma experiência de usuário suave e intuitiva."
+      "summary": "Meu portfólio pessoal desenvolvido com React, TypeScript e TailwindCSS, focado em performance e um layout limpo.",
+      "description": "Criei este site com foco em responsividade, acessibilidade e clean code. O design é minimalista e direto, priorizando navegação rápida e uma experiência fluida em qualquer dispositivo."
     }
   },
 
