@@ -1,3 +1,5 @@
+import { Button } from "@nextui-org/react"
+import { ExternalLink } from "lucide-react"
 
 
 interface ProjectMockupProps {
@@ -5,16 +7,28 @@ interface ProjectMockupProps {
   name: string
   summary: string
   description: string
+  link?: string
 }
 
-export function ProjectMockup({ mockupImage, name, summary, description }: ProjectMockupProps) {
+export function ProjectMockup({ mockupImage, name, summary, description, link }: ProjectMockupProps) {
   return(
     <div className="flex flex-col items-center justify-center w-fit select-none">
       <img src={mockupImage} alt="Imagem do Projeto" className="w-8/12 xl:w-5/12 select-none"/>
 
-      <h2 className=" text-center text-zinc-100 font-bold tracking-wide text-lg  lg:text-2xl">
-        {name}
-      </h2>
+      <div className="flex items-center gap-x-4">
+        <h2 className=" text-center text-zinc-100 font-bold tracking-wide text-lg  lg:text-2xl">
+          {name}
+        </h2>
+
+        {link && (
+          <Button className="bg-indigo-600 text-zinc-300 font-bold ">
+            <a href="https://iigdpb.com" target="_blank" className="flex items-center gap-x-2">
+              Acessar
+              <ExternalLink size={16} className="text-zinc-300/50" />
+            </a>
+          </Button>
+        )}
+      </div>
       
       <p className="w-8/12 xl:w-5/12 select-none text-[2.7vw] text-zinc-300 text-center leading-loose italic py-2
         sm:text-base 
