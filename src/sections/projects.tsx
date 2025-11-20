@@ -52,6 +52,7 @@ export function Projects() {
               name="IIGD João Pessoa"
               summary={t("projects.church.summary")}
               description={t("projects.church.description")}
+              link="https://iigdpb.com"
             />
           </SwiperSlide>
           <SwiperSlide>
